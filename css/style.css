@@ -1,0 +1,30 @@
+/* css/style.css */
+
+html,
+body {
+  height: 100%;
+}
+
+.bg-body-tertiary {
+    background-color: #f8f9fa !important;
+}
+
+.form-signin {
+  max-width: 400px;
+  padding: 1rem;
+}
+
+.form-signin .form-floating:focus-within {
+  z-index: 2;
+}
+
+/* 구글 로그인 버튼 스타일 */
+#googleLoginBtn {
+    border: 1px solid #dfe1e5;
+    transition: background-color .2s, box-shadow .2s;
+}
+
+#googleLoginBtn:hover {
+    background-color: #f8f9fa; /* 살짝 어두워지는 효과 */
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
